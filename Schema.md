@@ -41,7 +41,6 @@
 * `video_id` references `videos`
 * index on `video_id
 * `user_id` references `users`
-* index on `user_id`
 * index on [:video_id, :user_id], unique: true
 
 ## `comments`
@@ -56,5 +55,5 @@
 
 * `video_id` references `videos`
 * `user_id` references `users`
-
-// no need for indexes since the `likes` table makes them for us
+* index on `video_id`
+* index on `user_id`
