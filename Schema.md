@@ -40,7 +40,7 @@
 
 * `video_id` references `videos`
 * `user_id` references `users`
-* index on [:video_id, :user_id], unique: true
+* index on `[:video_id, :user_id], unique: true`
 
 // We don't need a separate index for `video_id` or `user_id` because the combination index adds them for us.
 
