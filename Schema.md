@@ -39,9 +39,10 @@
 | `updated_at` | datetime  | not null                       |
 
 * `video_id` references `videos`
-* index on `video_id
 * `user_id` references `users`
 * index on [:video_id, :user_id], unique: true
+
+// We don't need a separate index for `video_id` or `user_id` because the combination index adds them for us.
 
 ## `comments`
 |  column name | data type |             details            |
