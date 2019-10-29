@@ -56,4 +56,5 @@
 
 * `video_id` references `videos`
 * `user_id` references `users`
+
 // no need for indexes since the `likes` table makes them for us
