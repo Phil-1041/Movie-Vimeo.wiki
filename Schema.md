@@ -13,3 +13,47 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+## `videos`
+|  column name  | data type |             details            |
+|:-------------:|:---------:|:------------------------------:|
+| `id`          |  integer  | not null, primary key          |
+| `address`     |   string  | not null, unique               |
+| `title`       |   string  | not null, indexed              |
+| `description` |    text   | not null                       |
+| `owner`       |  integer  | not null, indexed, foreign key |
+| `created_at`  |  datetime | not null                       |
+| `updated_at`  |  datetime | not null                       |
+
+* `owner` references `users`
+* index on `owner`
+* index on `title`
+
+## `likes`
+|  column name | data type |             details            |
+|:------------:|:---------:|:------------------------------:|
+| `id`         |  integer  | not null, primary key          |
+| `video_id`   |  integer  | not null, indexed, foreign key |
+| `user_id`    |  integer  | not null, indexed, foreign key |
+| `created_at` |  datetime | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* `video_id` references `videos`
+* index on `video_id
+* `user_id` references `users`
+* index on `user_id`
+* index on [:video_id, :user_id], unique: true
+
+## `comments`
+|  column name | data type |             details            |
+|:------------:|:---------:|:------------------------------:|
+| `id`         |  integer  | not null, primary key          |
+| `video_id`   |  integer  | not null, indexed, foreign key |
+| `user_id`    |  integer  | not null, indexed, foreign key |
+|    `body`    |    text   | not null                       |
+| `created_at` |  datetime | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* `video_id` references `videos`
+* `user_id` references `users`
+// no need for indexes since the `likes` table makes them for us
