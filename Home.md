@@ -4,4 +4,4 @@ Welcome to the FSP wiki!
 
 Vimeo Live
 
-* Schema
+* [Schema](https://github.com/Phil-1041/FSP/wiki/Schema)
