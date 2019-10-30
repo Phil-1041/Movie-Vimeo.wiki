@@ -50,11 +50,14 @@
 | `id`         |  integer  | not null, primary key          |
 | `video_id`   |  integer  | not null, indexed, foreign key |
 | `user_id`    |  integer  | not null, indexed, foreign key |
+| `comment_id` |  integer  | not null, indexed, foreign key |
 |    `body`    |    text   | not null                       |
 | `created_at` |  datetime | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 * `video_id` references `videos`
 * `user_id` references `users`
+* `comment_id` references `comments`
 * index on `video_id`
 * index on `user_id`
+* index on `comment_id`
