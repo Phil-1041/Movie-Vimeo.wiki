@@ -59,22 +59,18 @@
      },
      likes: {
        234: {
-         id: 234,
          video_id: 1,
          user_id: 7256,
        },
        9909: {
-         id: 9909,
          video_id: 1,
          user_id: 674,
        },
        14256: {
-         id: 14256,
          video_id: 1,
          user_id: 1520,
        },
        748: {
-         id: 748,
          video_id: 1,
          user_id: 54,
        }
