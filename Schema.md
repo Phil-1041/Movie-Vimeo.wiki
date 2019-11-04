@@ -3,7 +3,7 @@
 |    column name    | data type |          details          |
 |:-----------------:|:---------:|:-------------------------:|
 | `id`              |  integer  | not null, primary key     |
-| `username`        |   string  | not null, indexed, unique |
+| `name`        |   string  | not null, indexed, unique |
 | `email`           |   string  | not null, indexed, unique |
 | `password_digest` |   string  | not null                  |
 | `session_token`   |   string  | not null, indexed, unique |
@@ -18,7 +18,6 @@
 |  column name  | data type |             details            |
 |:-------------:|:---------:|:------------------------------:|
 | `id`          |  integer  | not null, primary key          |
-| `address`     |   string  | not null, unique               |
 | `title`       |   string  | not null, indexed              |
 | `description` |    text   | not null                       |
 | `owner`       |  integer  | not null, indexed, foreign key |
