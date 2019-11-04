@@ -20,11 +20,11 @@
 | `id`          |  integer  | not null, primary key          |
 | `title`       |   string  | not null, indexed              |
 | `description` |    text   | not null                       |
-| `owner`       |  integer  | not null, indexed, foreign key |
+| `owner_id`    |  integer  | not null, indexed, foreign key |
 | `created_at`  |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
-* `owner` references `users`
+* `owner_id` references `users`
 * index on `owner`
 * index on `title`
 
