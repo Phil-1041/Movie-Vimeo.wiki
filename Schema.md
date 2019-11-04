@@ -33,19 +33,16 @@
 * index on `title`
 
 ## `likes`
-|  Column Name | Data Type |             Details            |
-|:------------:|:---------:|:------------------------------:|
-| `id`         |  integer  | not null, primary key          |
-| `video_id`   |  integer  | not null, indexed, foreign key |
-| `user_id`    |  integer  | not null, indexed, foreign key |
-| `created_at` |  datetime | not null                       |
-| `updated_at` |  datetime | not null                       |
+|  Column Name   | Data Type |             Details            |
+|:--------------:|:---------:|:------------------------------:|
+| `id`           |  integer  | not null, primary key          |
+| `likable_id`   |  bigint   | not null, indexed, foreign key |
+| `likeable_type`|  string   | not null, indexed, foreign key |
+| `created_at`   |  datetime | not null                       |
+| `updated_at`   |  datetime | not null                       |
 
-* `video_id` references `videos`
-* `user_id` references `users`
-* index on `[:video_id, :user_id], unique: true`
-
-// We don't need a separate index for `video_id` or `user_id` because the combination index adds them for us.
+* `likeable_id` is a `polymorphic association`
+* `likeable_id` and `lkeable_type` created using `t.references` migration form
 
 ## `comments`
 |  Column Name | Data Type |             Details            |
