@@ -22,3 +22,8 @@
 * Anyone can search for videos by video title and video tags
 
 ### 7. Production README
+
+BONUS:
+* Number of plays
+* User profiles and following
+* Password-protected videos
