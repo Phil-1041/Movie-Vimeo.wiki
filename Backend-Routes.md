@@ -7,7 +7,7 @@
 * `POST /api/users` - Sign up new user
 ### `session`
 * `POST /api/session` - Login
-* 'DELETE /api/session' - Logout
+* `DELETE /api/session` - Logout
 ## `videos`
 * GET
 * GET
