@@ -23,7 +23,7 @@
 
 ### 7. Production README
 
-BONUS:
+### BONUS:
 * Number of plays
 * User profiles and following
 * Password-protected videos
