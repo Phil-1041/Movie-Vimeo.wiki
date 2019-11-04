@@ -1,5 +1,5 @@
 Welcome to the FSP wiki!
-
+![vimeo_logo](https://prowly-uploads.s3.eu-west-1.amazonaws.com/uploads/press_rooms/company_logos/563/indeks.png)
 # Vimeo Design Documents
 
 [Real Vimeo](https://vimeo.com/)
