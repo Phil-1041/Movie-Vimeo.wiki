@@ -19,7 +19,10 @@
 |:-------------:|:---------:|:------------------------------:|
 | `id`          |  integer  | not null, primary key          |
 | `title`       |   string  | not null, indexed              |
-| `description` |    text   | not null                       |
+| `description` |    text   |                                |
+| `privacy`     |   string  |                                |
+| `tags`        |   string  |                                |
+| `content_rate`|  boolean  | default false                  |
 | `owner_id`    |  integer  | not null, indexed, foreign key |
 | `created_at`  |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
