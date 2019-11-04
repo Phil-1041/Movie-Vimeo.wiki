@@ -1,6 +1,6 @@
 # Database Schema
 ## `users`
-|    column name    | data type |          details          |
+|    Column Name    | Data Type |          Details          |
 |:-----------------:|:---------:|:-------------------------:|
 | `id`              |  integer  | not null, primary key     |
 | `name`        |   string  | not null, indexed, unique |
@@ -15,7 +15,7 @@
 * index on `session_token, unique: true`
 
 ## `videos`
-|  column name  | data type |             details            |
+|  Column Name  | Data Type |             Details            |
 |:-------------:|:---------:|:------------------------------:|
 | `id`          |  integer  | not null, primary key          |
 | `title`       |   string  | not null, indexed              |
@@ -29,7 +29,7 @@
 * index on `title`
 
 ## `likes`
-|  column name | data type |             details            |
+|  Column Name | Data Type |             Details            |
 |:------------:|:---------:|:------------------------------:|
 | `id`         |  integer  | not null, primary key          |
 | `video_id`   |  integer  | not null, indexed, foreign key |
@@ -44,7 +44,7 @@
 // We don't need a separate index for `video_id` or `user_id` because the combination index adds them for us.
 
 ## `comments`
-|  column name | data type |             details            |
+|  Column Name | Data Type |             Details            |
 |:------------:|:---------:|:------------------------------:|
 | `id`         |  integer  | not null, primary key          |
 | `video_id`   |  integer  | not null, indexed, foreign key |
