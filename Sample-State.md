@@ -1,18 +1,18 @@
 ```javascript
 {
   entities: {
-     users: {
+    users: {
       21: {
-         id: 21,
-         username: DemoUser,
-         email: "sample_email@sample.com",
-         uploaded_videos: [81284],
-         likes: [234, 9909, 14256, 748],
+        id: 21,
+        username: DemoUser,
+        email: "sample_email@sample.com",
+        uploaded_videos: [81284],
+        likes: 4, //count of likes
       }
     },
     videos: {
       1: {
-        id: 1
+        id: 1,
         address: DemoUser,
         title: "sample_email@sample.com",
         description: [81284],
@@ -77,7 +77,9 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    session_login: true/false,
+    login_screen: true/false,
   },
   errors: {
     login: ["Incorrect username or password"],
