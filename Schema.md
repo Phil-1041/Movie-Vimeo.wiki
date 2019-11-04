@@ -22,6 +22,7 @@
 | `description` |    text   |                                |
 | `privacy`     |   string  |                                |
 | `tags`        |   string  |                                |
+| `language`    |   string  |                                |
 | `content_rate`|  boolean  | default false                  |
 | `owner_id`    |  integer  | not null, indexed, foreign key |
 | `created_at`  |  datetime | not null                       |
