@@ -15,11 +15,11 @@
 * `DELETE /api/videos/:video_id` - Allow user to delete their own videos
 * `PATCH /api/videos/:video_id` - Allow user to update their own videos
 ### `comments`
-* `POST /api/comments` - Create a comment
-* `DELETE /api/comments/:comment_id` - Delete a comment
-* `PATCH /api/comments/:comment_id` - Update a comment
+* `POST /api/videos/:video_id/comments` - Create a comment
+* `DELETE /api/videos/:video_id/comments` - Delete a comment
+* `PATCH /api/videos/:video_id/comments` - Update a comment
 ### `likes`
-* `POST /api/likes` - Create a like 
-* `DELETE /api/likes` - Remove a like
+* `POST /api/videos/:video_id/likes` - Create a like 
+* `DELETE /api/videos/:video_id/likes` - Remove a like
 
 No `GET` routes for comments and likes because these routes render the api/video/show.json.jbuilder view. See [Sample State](https://github.com/Phil-1041/FSP/wiki/Sample-State).
