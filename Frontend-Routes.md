@@ -22,5 +22,6 @@
 * `/linkedin`
   * `Redirect` to Linkedin Profile
 
+`Modal` contains the user authentication forms and signup forms for the user
 
   
