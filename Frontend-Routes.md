@@ -1,13 +1,26 @@
 ## Frontend Routes
 
 ### Components are organized as follows:
-* Root
-  * App
-    * NavBar
+* `Root`
+  * `App`
+    * `Modal`
+    * `SplashNav`/`AuthNav`
     * (Main Content)
-    * SideNavBar
+    * `Footer`
 
 ### Routes (defined in App) will render the Main Content
-* `/` (actual site has no /, pure "vimeo.com")
-* redirects to "vimeo.com" after login
+* `/` `AuthRoute` 
+  * `Splash`
+* `/home` `ProtectedRoute`
+  * `Home`
+* `/videos`
+  * `VideoIndex`
+* `/videos/upload`
+  * `VideoUploadForm`
+* `/video/:videoId`
+  * `VideoShow`
+* `/linkedin`
+  * `Redirect` to Linkedin Profile
+
+
   
