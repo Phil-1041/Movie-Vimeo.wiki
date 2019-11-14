@@ -82,8 +82,8 @@
     login_screen: true/false,
   },
   errors: {
-    login: ["Incorrect username or password"],
-    uploadVid: ["Video is not the correct format"],
+    session: ["Incorrect username or password"],
+    video: ["Please attach a video"],
     comment: ["Comment cannot be blank"],
   },
   session: { currentUserId: 21 }
