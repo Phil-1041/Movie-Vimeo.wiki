@@ -3,7 +3,7 @@
 * `GET / StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/users/` - Retrieve user's info (and uploaded videos) retrieve anything else?
+* `GET /api/users` - Retrieve user's info (and uploaded videos) retrieve anything else?
 * `POST /api/users` - Sign up new user
 ### `session`
 * `POST /api/session` - Login
