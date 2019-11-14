@@ -1,7 +1,6 @@
 # Backend Routes
 ## HTML
 * `GET / StaticPagesController#root`
-* `SHOW / 
 ## API Endpoints
 ### `users`
 * `GET /api/users/` - Retrieve user's info (and uploaded videos) retrieve anything else?
@@ -20,7 +19,7 @@
 * `DELETE /api/comments/:comment_id` - Delete a comment
 * `PATCH /api/comments/:comment_id` - Update a comment
 ### `likes`
-* `POST /api/likes' - Create a like 
+* `POST /api/likes` - Create a like 
 * `DELETE /api/likes` - Remove a like
 
 No `GET` routes for comments and likes because these routes render the api/video/show.json.jbuilder view. See [Sample State](https://github.com/Phil-1041/FSP/wiki/Sample-State).
