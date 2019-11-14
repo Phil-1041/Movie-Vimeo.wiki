@@ -1,6 +1,7 @@
 # Backend Routes
 ## HTML
 * `GET / StaticPagesController#root`
+* `SHOW / 
 ## API Endpoints
 ### `users`
 * `GET /api/users/` - Retrieve user's info (and uploaded videos) retrieve anything else?
@@ -14,8 +15,6 @@
 * `POST /api/videos` - Upload and save video to database
 * `DELETE /api/videos/:video_id` - Allow user to delete their own videos
 * `PATCH /api/videos/:video_id` - Allow user to update their own videos
-* `GET /api/videos/:video_id/comments` - Retrieve all comments for a particular video
-* `GET /api/videos/:video_id/likes` - Retrieve likes for a video
 ### `comments`
 * `POST /api/comments` - Create a comment
 * `DELETE /api/comments/:comment_id` - Delete a comment
@@ -23,3 +22,5 @@
 ### `likes`
 * `POST /api/likes' - Create a like 
 * `DELETE /api/likes` - Remove a like
+
+No `GET` routes for comments and likes because these routes render the api/video/show.json.jbuilder view. See [Sample State](https://github.com/Phil-1041/FSP/wiki/Sample-State).
